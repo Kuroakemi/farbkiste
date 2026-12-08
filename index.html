@@ -6,8 +6,8 @@
 <title>Manu’s Farbkiste</title>
 <meta name="theme-color" content="#14151a">
 <meta name="apple-mobile-web-app-title" content="Farbkiste">
-<link rel="icon" href="icon.png?v=2">
-<link rel="apple-touch-icon" href="icon.png?v=2">
+<link rel="icon" href="icon.png?v=3">
+<link rel="apple-touch-icon" href="icon.png?v=3">
 <!-- Supabase-Bibliothek: übernimmt Login und Datenbank-Anfragen -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
@@ -26,7 +26,7 @@
     transform-origin: top; animation: tropfen 1.4s ease-out; }
   @keyframes tropfen { from { transform: scaleY(0); } to { transform: scaleY(1); } }
   .titel { display: flex; align-items: center; gap: 10px; min-width: 0; }
-  .logo { width: 34px; height: 34px; flex: none; animation: wackeln 1.2s ease-in-out .3s; }
+  .logo { width: 40px; height: 40px; object-fit: contain; flex: none; animation: wackeln 1.2s ease-in-out .3s; }
   @keyframes wackeln { 0%,100% { transform: rotate(0); } 25% { transform: rotate(-12deg); } 60% { transform: rotate(8deg); } }
   h1 { font-size: 1.3rem; margin: 0; line-height: 1.1; }
   h1 .manu { color: var(--accent); font-weight: 800; }
@@ -212,11 +212,8 @@
 
 <header>
   <div class="titel">
-    <!-- Logo: ein oranger Farbtropfen -->
-    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true">
-      <path d="M16 2C16 2 6 14 6 20.5a10 10 0 0 0 20 0C26 14 16 2 16 2z" fill="#ff7a1a"/>
-      <path d="M11.5 19.5c0 2.6 1.6 4.6 3.8 5.3" stroke="#ffd2a8" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-    </svg>
+    <!-- Logo: gleiches Emblem wie das App-Icon -->
+    <img class="logo" src="logo.png?v=3" alt="" aria-hidden="true">
     <div>
       <h1><span class="manu">Manu’s</span> Farbkiste</h1>
       <div id="spruch" title="Antippen für einen neuen Spruch"></div>
