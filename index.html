@@ -21,8 +21,8 @@
   /* Kopfzeile mit oranger Farbkante, von der Farbe heruntertropft */
   header { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 4px solid var(--accent);
            padding: 12px 16px 10px; display: flex; align-items: center; justify-content: space-between; }
-  header::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 22px; pointer-events: none;
-    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='22' viewBox='0 0 120 22'%3E%3Cpath fill='%23ff7a1a' d='M0 0h120v4c-6 0-8 1-10 1s-2 14-6 14-4-14-7-14c-9 0-12-1-20-1s-5 8-9 8-4-8-8-8c-10 0-14 2-21 2s-3 10-7 10-5-10-9-10C15 6 8 4 0 4z'/%3E%3C/svg%3E") repeat-x;
+  header::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 34px; pointer-events: none;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='34' viewBox='0 0 240 34'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8c28'/%3E%3Cstop offset='1' stop-color='%23f0640f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url%28%23g%29'%3E%3Cpath d='M0 0H240V4H0Z'/%3E%3Cpath d='M14 4Q18.4 4 18.4 10L18.6 14L21.4 14L21.6 10Q21.6 4 26 4Z'/%3E%3Cpath d='M20 8.879999999999999C21.92 12.719999999999999 23.2 14.64 23.2 16.24A3.2 3.2 0 0 1 16.8 16.24C16.8 14.64 18.08 12.719999999999999 20 8.879999999999999Z'/%3E%3Cpath d='M62 4Q66.4 4 66.4 10L66.6 24L69.4 24L69.6 10Q69.6 4 74 4Z'/%3E%3Cpath d='M68 17.92C70.28 22.48 71.8 24.76 71.8 26.66A3.8 3.8 0 0 1 64.2 26.66C64.2 24.76 65.72 22.48 68 17.92Z'/%3E%3Cpath d='M74 4Q78.4 4 78.4 10L78.6 9L81.4 9L81.6 10Q81.6 4 86 4Z'/%3E%3Cpath d='M80 5.16C81.44 8.04 82.4 9.48 82.4 10.68A2.4 2.4 0 0 1 77.6 10.68C77.6 9.48 78.56 8.04 80 5.16Z'/%3E%3Cpath d='M132 4Q136.4 4 136.4 10L136.6 17L139.4 17L139.6 10Q139.6 4 144 4Z'/%3E%3Cpath d='M138 11.559999999999999C140.04 15.64 141.4 17.68 141.4 19.38A3.4 3.4 0 0 1 134.6 19.38C134.6 17.68 135.96 15.64 138 11.559999999999999Z'/%3E%3Cpath d='M190 4Q194.4 4 194.4 10L194.6 11L197.4 11L197.6 10Q197.6 4 202 4Z'/%3E%3Cpath d='M196 6.5200000000000005C197.68 9.88 198.8 11.56 198.8 12.959999999999999A2.8 2.8 0 0 1 193.2 12.959999999999999C193.2 11.56 194.32 9.88 196 6.5200000000000005Z'/%3E%3Cpath d='M200 4Q204.4 4 204.4 10L204.6 21L207.4 21L207.6 10Q207.6 4 212 4Z'/%3E%3Cpath d='M206 15.879999999999999C207.92 19.72 209.2 21.64 209.2 23.24A3.2 3.2 0 0 1 202.8 23.24C202.8 21.64 204.08 19.72 206 15.879999999999999Z'/%3E%3Cpath d='M68 28.8C68.75 30.6 69.5 31.5 69.5 31.95A1.5 1.5 0 0 1 66.5 31.95C66.5 31.5 67.25 30.6 68 28.8Z'/%3E%3Cpath d='M104 8.76C104.9 10.92 105.8 12 105.8 12.54A1.8 1.8 0 0 1 102.2 12.54C102.2 12 103.1 10.92 104 8.76Z'/%3E%3Cpath d='M160 6.66C160.65 8.22 161.3 9 161.3 9.39A1.3 1.3 0 0 1 158.7 9.39C158.7 9 159.35 8.22 160 6.66Z'/%3E%3Cpath d='M228 10.3C228.75 12.1 229.5 13 229.5 13.45A1.5 1.5 0 0 1 226.5 13.45C226.5 13 227.25 12.1 228 10.3Z'/%3E%3C/g%3E%3C/svg%3E") repeat-x;
     transform-origin: top; animation: tropfen 1.4s ease-out; }
   @keyframes tropfen { from { transform: scaleY(0); } to { transform: scaleY(1); } }
   .titel { display: flex; align-items: center; gap: 10px; min-width: 0; }
@@ -32,7 +32,7 @@
   h1 .manu { color: var(--accent); font-weight: 800; }
   #spruch { font-size: .78rem; color: var(--muted); margin-top: 2px; cursor: pointer; user-select: none; }
   @media (prefers-reduced-motion: reduce) { header::after, .logo { animation: none; } }
-  main { max-width: 720px; margin: 0 auto; padding: 30px 16px 16px; }
+  main { max-width: 720px; margin: 0 auto; padding: 40px 16px 16px; }
   button, input, select, textarea { font: inherit; color: inherit; }
   button { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; cursor: pointer; }
   button.primary { background: var(--accent); border-color: var(--accent); color: #2a1200; font-weight: 600; }
